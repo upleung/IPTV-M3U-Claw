@@ -1,7 +1,17 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml"
-#EXTINF:-1 tvg-name="翡翠台4K" tvg-logo="https://live.fanmingming.cn/tv/翡翠台4K.png" group-title="港澳台",翡翠台4K
-http://cdn6.163189.xyz/163189/fct4k
-#EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://live.fanmingming.cn/tv/翡翠台4K.png" group-title="港澳台",翡翠台
-http://cdn6.163189.xyz/163189/fct4k
-#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4K.png" group-title="央视频道",CCTV4
-http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8
+#EXTINF:-1 tvg-name="翡翠台4K" tvg-logo="" group-title="港澳台",翡翠台4K
+https://cdn.qd.je/163189/fct4k
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="" group-title="港澳台",翡翠台
+https://cdn.qd.je/163189/fct4k
+#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="" group-title="港澳台",凤凰中文
+https://cdn.qd.je/163189/fhzw
+#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台",凤凰资讯
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+#EXTINF:-1 tvg-name="CCTV1港澳版" tvg-logo="" group-title="港澳台",CCTV1港澳版
+https://cdn.qd.je/163189/rthk33
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="" group-title="央视频道",CCTV1
+https://cdn.qd.je/163189/cctv13-2
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="" group-title="央视频道",CCTV13
+https://cdn.qd.je/163189/cctv13-2
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="" group-title="地方频道",广州综合
+https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&amp%3BtxSecret=7e4590b2320037d7ce49ce9eac2dd6c0
